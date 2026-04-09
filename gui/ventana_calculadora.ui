@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Dialog</class>
+ <widget class="QDialog" name="Dialog">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>567</width>
+    <height>424</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string> calculadora fer nozaka</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">/* ─── QDialog principal ──────────────────────────────────── */
+QDialog {
+    background-color: #F8F9FB;
+    border-radius: 10px;
+    font-family: &quot;Segoe UI&quot;, &quot;Inter&quot;, sans-serif;
+    font-size: 13px;
+    color: #1F2937;
+}
+
+/* ─── QLabel ─────────────────────────────────────────────── */
+QLabel {
+    color: #6B7280;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+    background: transparent;
+}
+
+/* Títulos / labels de sección más prominentes */
+QLabel#label_resultado {
+    color: #1F2937;
+    font-size: 48px;
+    font-weight: 500;
+}
+
+/* ─── QLineEdit ──────────────────────────────────────────── */
+QLineEdit {
+    background-color: #FFFFFF;
+    border: 1px solid #D1D5DB;
+    border-radius: 6px;
+    padding: 7px 10px;
+    color: #374151;
+    font-size: 13px;
+    selection-background-color: #DBEAFE;
+}
+
+QLineEdit:hover {
+    border-color: #9CA3AF;
+}
+
+QLineEdit:focus {
+    border-color: #3B5998;
+    outline: none;
+}
+
+QLineEdit:disabled {
+    background-color: #F3F4F6;
+    color: #9CA3AF;
+    border-color: #E5E7EB;
+}
+
+QLineEdit::placeholder {
+    color: #D1D5DB;
+}
+
+/* ─── QPushButton – primario ─────────────────────────────── */
+QPushButton {
+    background-color: #3B5998;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 6px;
+    padding: 7px 18px;
+    font-size: 12px;
+    font-weight: 600;
+    min-width: 72px;
+}
+
+QPushButton:hover {
+    background-color: #2D4580;
+}
+
+QPushButton:pressed {
+    background-color: #243870;
+}
+
+QPushButton:disabled {
+    background-color: #E5E7EB;
+    color: #9CA3AF;
+}
+
+/* ─── QPushButton – secundario (cancelar) ────────────────── */
+QPushButton#cancelButton,
+QPushButton[flat=&quot;true&quot;] {
+    background-color: #FFFFFF;
+    color: #374151;
+    border: 1px solid #D1D5DB;
+}
+
+QPushButton#cancelButton:hover,
+QPushButton[flat=&quot;true&quot;]:hover {
+    background-color: #F3F4F6;
+    border-color: #9CA3AF;
+}
+
+QPushButton#cancelButton:pressed,
+QPushButton[flat=&quot;true&quot;]:pressed {
+    background-color: #E5E7EB;
+}</string>
+  </property>
+  <layout class="QVBoxLayout" name="verticalLayout_2">
+   <item>
+    <layout class="QVBoxLayout" name="verticalLayout">
+     <item>
+      <layout class="QGridLayout" name="gridLayout">
+       <item row="0" column="0">
+        <widget class="QLabel" name="label">
+         <property name="text">
+          <string>número 1</string>
+         </property>
+        </widget>
+       </item>
+       <item row="0" column="1">
+        <widget class="QLineEdit" name="edit_numero1"/>
+       </item>
+       <item row="1" column="0">
+        <widget class="QLabel" name="label_2">
+         <property name="text">
+          <string>número 2</string>
+         </property>
+        </widget>
+       </item>
+       <item row="1" column="1">
+        <widget class="QLineEdit" name="edit_numero2"/>
+       </item>
+      </layout>
+     </item>
+     <item>
+      <widget class="QPushButton" name="boton_sumar">
+       <property name="text">
+        <string>sumar</string>
+       </property>
+      </widget>
+     </item>
+    </layout>
+   </item>
+   <item>
+    <widget class="QLabel" name="label_resultado">
+     <property name="font">
+      <font>
+       <pointsize>-1</pointsize>
+       <weight>62</weight>
+       <bold>true</bold>
+      </font>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="text">
+      <string>0</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignCenter</set>
+     </property>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
